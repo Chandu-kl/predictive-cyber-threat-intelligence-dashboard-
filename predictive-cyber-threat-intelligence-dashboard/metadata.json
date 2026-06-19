@@ -1,0 +1,5 @@
+{
+  "name": "Predictive Cyber Threat Intelligence Dashboard",
+  "description": "An AI-powered dashboard that allows users to upload CSV files of threat data to generate predictive insights and visualizations. All data processing is done offline in the browser.",
+  "requestFramePermissions": []
+}
